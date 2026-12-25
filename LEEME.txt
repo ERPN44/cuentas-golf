@@ -27,3 +27,5 @@ Versión 1.5: botones + y − únicamente en la sección de captura. La liquidac
 Versión 1.6: se respeta el signo elegido en captura para todos los rubros, incluida Entrada. No se invierte automáticamente la entrada en el saldo final. Positivo suma; negativo resta.
 
 Versión 1.8: se eliminan los montos rápidos predeterminados. Todos los importes monetarios se capturan manualmente; se conservan los controles + y − para elegir si el importe suma o resta.
+
+Versión 1.9: al entrar a un campo de importe existente, el contenido se selecciona automáticamente para poder reemplazarlo escribiendo el nuevo monto, sin borrar manualmente.
