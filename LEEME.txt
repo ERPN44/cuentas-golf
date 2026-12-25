@@ -55,3 +55,6 @@ Versión 3.1: renovación visual Premium Golf con fondo claro, verde bosque y de
 
 
 Versión 3.2: reconstrucción de la interfaz móvil Premium Golf. La configuración de jugadores se presenta en una tarjeta compacta; la captura utiliza pestañas horizontales y tarjetas individuales con importe y controles de signo en una fila dedicada; se incorpora navegación inferior hacia Captura, Sumas, Balance y Partida. Se conserva la lógica de cálculos, datos y exportación.
+
+
+Versión 3.3: la exportación PNG ahora incluye, además de la tabla completa por rubros, un resumen destacado de saldo final por jugador y el balance general al pie. El resumen utiliza los mismos cálculos de la liquidación en pantalla.
