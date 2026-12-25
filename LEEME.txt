@@ -82,3 +82,6 @@ Versión 4.0: rediseño del encabezado CUENTAS para acercarlo a la referencia pr
 
 
 Versión 4.1: se restaura el encabezado visual de la versión 3.9 a petición del usuario. Se mantiene el resto de la aplicación sin cambios.
+
+
+Versión 4.2: encabezado simplificado con fondo verde de golf, una bandera dorada estilizada sobre el green, título CUENTAS blanco y distintivo de versión discreto. Se mantiene intacto el resto de la interfaz y toda la lógica de la aplicación.
