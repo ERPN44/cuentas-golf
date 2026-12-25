@@ -88,3 +88,6 @@ Versión 4.2: encabezado simplificado con fondo verde de golf, una bandera dorad
 
 
 Versión 4.3: se elimina el texto blanco pequeño “Control de partida · pesos mexicanos” del encabezado. Se conservan el título, la bandera, el fondo verde y la insignia de versión.
+
+
+Versión 4.4: se sustituye la bandera dorada del encabezado por un símbolo de pesos ($) con acabado dorado, relieve y marco discreto. Se conservan el fondo verde de golf, el título CUENTAS y la insignia de versión; no se modifica la lógica de la aplicación.
