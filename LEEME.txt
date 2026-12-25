@@ -47,3 +47,5 @@ Versión 2.7: en pantallas pequeñas, los importes de captura ocupan una fila co
 Versión 2.8: los nombres nuevos se guardan automáticamente en el catálogo local para reutilizarlos en futuras partidas. Los nombres se normalizan y muestran siempre en MAYÚSCULAS, incluidos los que ya estaban guardados.
 
 Versión 2.9: el catálogo solo guarda nombres reales capturados o agregados por el usuario. Se excluyen los nombres de relleno «JUGADOR 1» a «JUGADOR 6», incluso si se habían guardado por error en versiones anteriores.
+
+Versión 3.0: se reduce el tamaño de letra de los selectores de nombres de jugadores para una captura más equilibrada en iPhone.
