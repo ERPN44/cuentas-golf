@@ -33,3 +33,5 @@ Versión 1.9: al entrar a un campo de importe existente, el contenido se selecci
 Versión 2.0: los jugadores se seleccionan desde una lista desplegable. La opción «Jugador nuevo» permite agregar un nombre al catálogo local del dispositivo para reutilizarlo en futuras partidas. Los nombres existentes se incorporan al catálogo automáticamente.
 
 Versión 2.1: el número de jugadores se elige con tres botones seleccionables: 4, 5 o 6 jugadores.
+
+Versión 2.3: O'Yes se calcula como Skins: se captura el valor por O'Yes y la cantidad ganada por cada jugador. El saldo es (O'Yes ganados por jugador x número de jugadores - total de O'Yes ganados) x valor por O'Yes.
