@@ -73,3 +73,6 @@ Versión 3.7: corrección de contraste del importe del balance general. El valor
 
 
 Versión 3.8: el importe numérico del balance general (#grandBalance) se fuerza a blanco con alto contraste sobre la franja verde. Corrección visual puntual, sin cambios funcionales.
+
+
+Versión 3.9: se refina el encabezado con una marca de golf junto al título CUENTAS y una curva dorada decorativa debajo del nombre, siguiendo la referencia visual compartida. Solo cambia el encabezado; se mantienen intactos los demás elementos y la lógica.
