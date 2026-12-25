@@ -29,3 +29,5 @@ Versión 1.6: se respeta el signo elegido en captura para todos los rubros, incl
 Versión 1.8: se eliminan los montos rápidos predeterminados. Todos los importes monetarios se capturan manualmente; se conservan los controles + y − para elegir si el importe suma o resta.
 
 Versión 1.9: al entrar a un campo de importe existente, el contenido se selecciona automáticamente para poder reemplazarlo escribiendo el nuevo monto, sin borrar manualmente.
+
+Versión 2.0: los jugadores se seleccionan desde una lista desplegable. La opción «Jugador nuevo» permite agregar un nombre al catálogo local del dispositivo para reutilizarlo en futuras partidas. Los nombres existentes se incorporan al catálogo automáticamente.
