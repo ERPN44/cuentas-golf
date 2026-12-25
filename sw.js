@@ -1,4 +1,4 @@
-const CACHE='cuentas-v10';
+const CACHE='cuentas-v11';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon.png'];
 self.addEventListener('install', event => {
   self.skipWaiting();
