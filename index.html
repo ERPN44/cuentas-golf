@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#063b2b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Cuentas">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png">
 <title>Cuentas</title>
-<!-- CUENTAS APP VERSION 3.5: balance general junto a su etiqueta en exportación -->
+<!-- CUENTAS APP VERSION 3.6: identidad visual de captura inspirada en boceto Premium Golf -->
 <!-- CUENTAS APP VERSION 1.3: cache refresh -->
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17211c;background:#f4f6f4;--green:#07583d;--gold:#c99a28;--line:#dce4de;--muted:#68756d}*{box-sizing:border-box}body{margin:0;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}header{background:linear-gradient(145deg,#063b2b,#08704b);color:white;padding:22px 18px 18px;border-radius:0 0 24px 24px;box-shadow:0 5px 20px #082e1d22}header .brand{display:flex;align-items:center;gap:12px}header img{width:58px;height:58px;border-radius:14px;object-fit:cover}h1{font-size:27px;margin:0}.version-tag{display:inline-block;margin-top:5px;padding:3px 9px;border:1px solid #b8d9c5;border-radius:999px;background:#ffffff18;color:#fff;font-size:11px;font-weight:800;letter-spacing:.5px}header small{color:#d5e8dc}.wrap{max-width:850px;margin:auto;padding:14px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:15px;margin:12px 0;box-shadow:0 2px 8px #18332208}.section-title{font-size:18px;font-weight:750;margin:0 0 12px}.players{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.count-buttons{display:flex;gap:6px;margin-top:6px}.count-btn{flex:0 1 auto;min-width:0;border:1px solid #cbd8cf;border-radius:8px;background:#fff;color:#254b37;padding:7px 10px;font-size:12px;line-height:1.2;font-weight:750}.count-btn.active{background:var(--green);border-color:var(--green);color:#fff}.player input{width:100%}.player select[data-player]{font-size:15px;padding:10px 9px;line-height:1.25}label{font-size:12px;color:var(--muted);display:block;margin:0 0 5px}input,select{font:inherit;border:1px solid #cfd9d1;border-radius:10px;padding:11px 10px;width:100%;background:#fff;color:#18231d;min-width:0}input:focus{outline:2px solid #8dbda4;border-color:transparent}.tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.tab{border:1px solid #cbd8cf;border-radius:12px;background:#fff;padding:13px 8px;font-weight:700;color:#254b37}.tab.active{background:var(--green);color:#fff;border-color:var(--green)}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:9px 0}.row .name{font-weight:650;flex:1}.amount{max-width:145px;text-align:right}.sign-controls{display:inline-flex;gap:6px;flex-shrink:0}.sign-btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid #b8cfc0;background:#eaf5ed;color:#07583d;border-radius:10px;min-width:42px;height:42px;font-weight:900;font-size:23px;line-height:1}.sign-btn.negative{border-color:#e0b9b2;background:#fff0ed;color:#b42318}.sign-btn:active{transform:scale(.96);filter:brightness(.96)}.capture-entry{display:flex;align-items:center;gap:7px;width:min(100%,390px)}.capture-entry input{flex:1;min-width:0;width:100%;max-width:none}.capture-entry .sign-controls{order:2}.sign-btn.selected{box-shadow:0 0 0 2px #07583d inset;background:#d3eadb}.sign-btn.negative.selected{box-shadow:0 0 0 2px #b42318 inset;background:#ffe0db}.capture-player{padding:10px 12px;margin:8px 0;border:1px solid #dce8df;border-left:4px solid #08704b;border-radius:13px;background:linear-gradient(110deg,#f8fbf8,#fff)}.capture-player:last-of-type{border-bottom:1px solid #dce8df}.capture-player .row{margin:2px 0;min-height:42px}.capture-player .player-meta{display:flex;align-items:center;gap:8px;min-width:0}.capture-player .player-index{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:8px;background:#e4eee7;color:#07583d;font-size:11px;font-weight:850;flex-shrink:0}.capture-player .name{font-size:15px;font-weight:750;color:#173c2a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.capture-player input.amount{font-size:17px;font-weight:750;min-height:42px;background:#fff;max-width:145px}.capture-player .capture-entry{width:min(62%,390px)}.capture-player .sign-btn{min-width:38px;height:38px;font-size:21px}@media(max-width:600px){.capture-player .row{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0}.capture-player .player-meta{width:100%;flex:1 1 100%}.capture-player .name{overflow:visible;text-overflow:clip;white-space:normal}.capture-player .capture-entry{width:100%;max-width:none}.capture-player input.amount{flex:1 1 auto;width:1%;max-width:none;min-width:0;font-size:20px;text-align:right;padding:10px 12px}.capture-player .sign-controls{gap:8px}.capture-player .sign-btn{min-width:48px;width:48px;height:44px;font-size:24px}}.capture-toolbar{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 12px}.cell-sign{display:flex;align-items:center;justify-content:flex-end;gap:3px}.cell-sign .sign-btn{min-width:23px;width:23px;height:25px;font-size:13px;padding:0}.cell-money{min-width:42px}.hint{font-size:12px;color:var(--muted);line-height:1.4}.total{background:#f0f5f1;border-radius:12px;padding:12px;margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-weight:700}.pill{font-size:12px;border-radius:99px;padding:6px 10px;font-weight:700;white-space:nowrap}.ok{background:#d9f3e3;color:#08783b}.bad{background:#ffeadc;color:#9a4015}.neutral{background:#e9ecea;color:#4c5a51}.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{padding:9px 8px;border-bottom:1px solid #e7ece8;text-align:right}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:white}th{color:#536158;background:#f5f7f5}td.pos{color:#08783b;font-weight:700}td.neg{color:#b23d27;font-weight:700}.big{font-size:25px;font-weight:800}.actions{display:flex;gap:8px;flex-wrap:wrap}.action{border:0;border-radius:11px;padding:11px 14px;background:#e8f1eb;color:#15573b;font-weight:700}.action.primary{background:var(--green);color:white}.foot{font-size:11px;color:#758078;text-align:center;padding:15px}.hidden{display:none!important}@media(min-width:650px){.tabs{grid-template-columns:repeat(4,1fr)}.players{grid-template-columns:repeat(3,1fr)}}
@@ -114,8 +114,66 @@ th{background:#f3f6f2}
 @media(min-width:650px){body{padding-bottom:20px}.wrap{max-width:760px}.bottom-nav{position:static;max-width:560px;margin:10px auto 0;box-shadow:none;background:#fff;backdrop-filter:none}.players{grid-template-columns:repeat(3,minmax(0,1fr))}.tabs{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}.tab{min-width:0}}
 @media(max-width:380px){.players{grid-template-columns:1fr}.capture-player{padding:11px}.capture-player .capture-entry{grid-template-columns:minmax(0,1fr) 43px 43px;gap:6px}.capture-player .sign-btn{width:43px;min-width:43px;height:46px}}
 
+
+/* CUENTAS 3.6 — visual styling inspired by the approved Premium Golf capture mockup.
+   CSS only: no changes to state, data, calculations, or event handlers. */
+:root{--green:#064b36;--deep:#032f25;--gold:#e2bd57;--pale-gold:#f6e6ad;--ink:#17251f;--line:#dce5de;--muted:#6d7a72}
+body{background:#f4f6f3;color:var(--ink)}
+header{position:relative;isolation:isolate;overflow:hidden;min-height:166px;padding:34px 20px 26px;border-radius:0 0 34px 34px;background:
+radial-gradient(ellipse at 16% 100%,#4b7b43 0%,transparent 33%),
+radial-gradient(ellipse at 72% 105%,#285e3c 0%,transparent 39%),
+linear-gradient(165deg,#032d24 0%,#07523a 54%,#0a6845 100%);box-shadow:0 7px 20px #052d211c}
+header:before{content:"";position:absolute;z-index:-1;left:-5%;right:-5%;bottom:10px;height:48px;opacity:.65;background:
+radial-gradient(ellipse at 12% 100%,#173e2a 0 25%,transparent 26%),
+radial-gradient(ellipse at 36% 100%,#285737 0 31%,transparent 32%),
+radial-gradient(ellipse at 66% 100%,#174b30 0 29%,transparent 30%),
+radial-gradient(ellipse at 90% 100%,#315f38 0 28%,transparent 29%)}
+header:after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:26px;background:linear-gradient(180deg,transparent,#062f25);border-bottom:3px solid var(--gold);border-radius:0 0 50% 18%}
+header .brand{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;text-align:center}
+header img{display:none}
+h1{position:relative;font-size:31px;line-height:1.15;letter-spacing:1.7px;font-weight:900;color:#fff;text-shadow:0 2px 3px #001b12}
+h1:before{content:"⚑";display:inline-block;margin-right:10px;color:var(--gold);font-size:34px;transform:rotate(8deg);text-shadow:0 2px 2px #001b12}
+.version-tag{margin-top:8px;padding:4px 12px;border:1.5px solid #d9c17e;border-radius:999px;background:#052f26;color:#fff6d7;font-size:11px;letter-spacing:.6px}
+header small{margin-top:4px;color:#e1ecdf;font-size:11px}
+.wrap{max-width:560px;padding:12px 12px 24px}
+.card{border:1px solid #e4e9e4;border-radius:21px;background:#fff;box-shadow:0 5px 18px #173a250c;padding:15px;margin:12px 0}
+.capture-card{padding:13px 12px 16px}
+.capture-card>.section-title{display:none}
+.capture-toolbar{margin:0 0 10px;padding:9px 10px;border:0;background:#f5f7f4}
+.capture-toolbar .hint{color:#6a786e;font-size:11px}
+#undoCapture{background:#f1f4f0;border:1px solid #dce5dc;color:#355344}
+.tabs{display:flex;gap:7px;overflow-x:auto;padding:1px 1px 12px;margin:0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;min-width:0;padding:13px 12px;border:0;border-radius:13px;background:#f2f5f1;color:#314c3c;font-size:14px;font-weight:800}
+.tab.active{position:relative;background:linear-gradient(135deg,#f7e8b5,#d9b64e);color:#172a20;border:1px solid #d2ad46;box-shadow:0 3px 9px #9a76251c}
+.capture-player{padding:11px 12px;margin:9px 0;border:1px solid #e1e7e1;border-left:4px solid #0b593d;border-radius:15px;background:linear-gradient(105deg,#fbfcfa,#fff);box-shadow:0 2px 7px #173a2508}
+.capture-player .player-meta{gap:9px}
+.capture-player .player-index{width:29px;height:29px;border-radius:9px;background:#e1eee3;color:#075238;font-size:11px}
+.capture-player .name{font-size:14px;font-weight:850;color:#14251c;letter-spacing:0}
+.capture-player .capture-entry{grid-template-columns:minmax(0,1fr) 43px 43px;gap:7px}
+.capture-player input.amount{height:45px;border:1.5px solid #d1d8d2;border-radius:11px;background:#fff;color:#121d17;font-size:19px;font-weight:800}
+.capture-player .sign-btn{width:43px;min-width:43px;height:45px;border:2px solid #075238;border-radius:10px;background:#dff0e4;color:#075238;font-size:23px;box-shadow:none}
+.capture-player .sign-btn.negative{border-color:#b72f24;background:#ffebe7;color:#b72f24}
+.capture-player .sign-btn.selected{background:#cde8d5;border-width:2px;box-shadow:0 0 0 2px #0b49351a}
+.capture-player .sign-btn.negative.selected{background:#ffded8;box-shadow:0 0 0 2px #b72f241a}
+.total{margin-top:13px;padding:13px 15px;border:1px solid #e7d08a;border-radius:14px;background:linear-gradient(100deg,#064b36,#0b6345);color:#fff;box-shadow:0 3px 8px #063d2b18}
+.total strong{font-size:20px;color:#fff4c6}
+.setup-card .section-title,.card:not(.capture-card) .section-title{color:#143c2a}
+.action.primary{background:#075039;border-color:#d9b95f;color:#fff}
+.action{border-radius:12px}
+@media(max-width:600px){
+header{min-height:155px;padding:31px 16px 23px}
+.wrap{padding:10px 10px 24px}
+.card{border-radius:19px}
+.capture-card{padding:12px 10px 15px}
+.capture-toolbar{flex-wrap:wrap}
+.capture-player{padding:10px 11px}
+.capture-player .capture-entry{grid-template-columns:minmax(0,1fr) 43px 43px;gap:6px}
+.capture-player .sign-btn{width:43px;min-width:43px}
+}
+
 </style></head><body>
-<header><div class="brand"><img src="icon.png" alt="Logo Cuentas"><div><h1>CUENTAS</h1><span class="version-tag">VERSIÓN 3.5</span><br><small>Control de partida · pesos mexicanos</small></div></div></header>
+<header><div class="brand"><img src="icon.png" alt="Logo Cuentas"><div><h1>CUENTAS</h1><span class="version-tag">VERSIÓN 3.6</span><br><small>Control de partida · pesos mexicanos</small></div></div></header>
 <main class="wrap" id="inicio">
 <section class="card setup-card" id="jugadores"><div class="section-title"><span class="step">01</span> Configura tu partida</div><label>Número de jugadores</label><div id="playerCountButtons" class="count-buttons" role="group" aria-label="Número de jugadores"><button type="button" class="count-btn" data-count="4">4 jugadores</button><button type="button" class="count-btn" data-count="5">5 jugadores</button><button type="button" class="count-btn" data-count="6">6 jugadores</button></div><div id="players" class="players" style="margin-top:12px"></div></section>
 <section class="card capture-card" id="captura"><div class="section-title"><span class="step">02</span> Captura de la partida</div><div id="tabs" class="tabs"></div><div class="capture-toolbar"><span class="hint">Captura manual · + suma / − resta</span><button class="action" type="button" id="undoCapture">Deshacer última captura</button></div><div id="capture" style="margin-top:8px"></div></section>
