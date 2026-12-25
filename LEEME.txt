@@ -67,3 +67,6 @@ Versión 3.5: en la exportación PNG, el importe del balance general se coloca c
 
 
 Versión 3.6: ajuste exclusivamente visual de la pantalla de captura inspirado en el boceto Premium Golf aprobado: encabezado verde profundo con acento dorado y bandera, fondo claro, pestañas doradas/verde, tarjetas compactas con borde verde, importes blancos y controles +/− verdes y rojos. No se modifican estructura de datos, cálculos, almacenamiento ni eventos.
+
+
+Versión 3.7: corrección de contraste del importe del balance general. El valor dentro de la franja verde ahora utiliza texto marfil/dorado muy claro para que sea claramente legible; los valores de saldo individual mantienen su contraste habitual. Sin cambios funcionales.
