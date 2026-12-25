@@ -58,3 +58,6 @@ Versión 3.2: reconstrucción de la interfaz móvil Premium Golf. La configuraci
 
 
 Versión 3.3: la exportación PNG ahora incluye, además de la tabla completa por rubros, un resumen destacado de saldo final por jugador y el balance general al pie. El resumen utiliza los mismos cálculos de la liquidación en pantalla.
+
+
+Versión 3.4: en la imagen PNG exportada, cada importe del saldo individual aparece junto al nombre del jugador, en lugar de quedar pegado al extremo derecho. El balance general permanece destacado al pie.
