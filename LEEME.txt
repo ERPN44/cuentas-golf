@@ -61,3 +61,6 @@ Versión 3.3: la exportación PNG ahora incluye, además de la tabla completa po
 
 
 Versión 3.4: en la imagen PNG exportada, cada importe del saldo individual aparece junto al nombre del jugador, en lugar de quedar pegado al extremo derecho. El balance general permanece destacado al pie.
+
+
+Versión 3.5: en la exportación PNG, el importe del balance general se coloca cerca de su etiqueta, alineado con los saldos individuales. Se mantiene el recuadro destacado inferior.
