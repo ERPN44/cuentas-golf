@@ -85,3 +85,6 @@ Versión 4.1: se restaura el encabezado visual de la versión 3.9 a petición de
 
 
 Versión 4.2: encabezado simplificado con fondo verde de golf, una bandera dorada estilizada sobre el green, título CUENTAS blanco y distintivo de versión discreto. Se mantiene intacto el resto de la interfaz y toda la lógica de la aplicación.
+
+
+Versión 4.3: se elimina el texto blanco pequeño “Control de partida · pesos mexicanos” del encabezado. Se conservan el título, la bandera, el fondo verde y la insignia de versión.
