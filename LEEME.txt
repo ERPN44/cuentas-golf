@@ -70,3 +70,6 @@ Versión 3.6: ajuste exclusivamente visual de la pantalla de captura inspirado e
 
 
 Versión 3.7: corrección de contraste del importe del balance general. El valor dentro de la franja verde ahora utiliza texto marfil/dorado muy claro para que sea claramente legible; los valores de saldo individual mantienen su contraste habitual. Sin cambios funcionales.
+
+
+Versión 3.8: el importe numérico del balance general (#grandBalance) se fuerza a blanco con alto contraste sobre la franja verde. Corrección visual puntual, sin cambios funcionales.
