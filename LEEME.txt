@@ -41,3 +41,5 @@ Versión 2.4: se agrega la exportación de la tabla completa de liquidación fin
 Versión 2.5: se alinea a la izquierda el encabezado «Jugador» con los nombres de jugadores en la imagen exportada del balance.
 
 Versión 2.6: rediseño de captura con tarjetas compactas por jugador, numeración visual, nombre destacado e importe más legible. Se conserva la lógica y los controles de signo.
+
+Versión 2.7: en pantallas pequeñas, los importes de captura ocupan una fila completa debajo del nombre para evitar que las cifras queden cortadas. Se amplían los controles de signo para facilitar el toque.
