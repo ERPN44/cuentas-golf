@@ -49,3 +49,6 @@ Versión 2.8: los nombres nuevos se guardan automáticamente en el catálogo loc
 Versión 2.9: el catálogo solo guarda nombres reales capturados o agregados por el usuario. Se excluyen los nombres de relleno «JUGADOR 1» a «JUGADOR 6», incluso si se habían guardado por error en versiones anteriores.
 
 Versión 3.0: se reduce el tamaño de letra de los selectores de nombres de jugadores para una captura más equilibrada en iPhone.
+
+
+Versión 3.1: renovación visual Premium Golf con fondo claro, verde bosque y detalles dorados. Se da prioridad visual a la captura: tarjetas de jugador más refinadas, campos de importe destacados y controles +/− con mayor jerarquía. Se conserva la lógica de juego, cálculos, almacenamiento y exportaciones de la versión anterior.
