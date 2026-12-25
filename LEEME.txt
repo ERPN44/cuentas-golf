@@ -35,3 +35,5 @@ Versión 2.0: los jugadores se seleccionan desde una lista desplegable. La opci�
 Versión 2.1: el número de jugadores se elige con tres botones seleccionables: 4, 5 o 6 jugadores.
 
 Versión 2.3: O'Yes se calcula como Skins: se captura el valor por O'Yes y la cantidad ganada por cada jugador. El saldo es (O'Yes ganados por jugador x número de jugadores - total de O'Yes ganados) x valor por O'Yes.
+
+Versión 2.4: se agrega la exportación de la tabla completa de liquidación final como imagen PNG, además del resumen CSV. Se actualiza la etiqueta visible de versión.
